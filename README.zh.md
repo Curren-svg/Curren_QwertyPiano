@@ -12,6 +12,18 @@
 - 快捷键：F8 开始 / F9 停止
 （就快捷键有点用）
 
+## 环境检测
+
+`check_env.bat` 检查 Python 是否在 PATH 里、`mido` 是否装了：
+
+```bat
+check_env.bat           :: 交互式检查，缺 mido 会问要不要装
+check_env.bat /fix      :: 缺 mido 直接装
+check_env.bat /nopause  :: 检查完不等按键
+```
+
+返回码 `0` = 就绪，`1` = 有缺失。`check_env.bat` 和 `check_env.ps1` 必须放在同一目录。
+
 ## 运行
 
 双击 `start.bat`，或python输入：

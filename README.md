@@ -12,6 +12,18 @@ A lightweight WebUI that turns MIDI files into QWERTY keystrokes and plays them 
 - Hotkeys: F8 start / F9 stop
 (To be honest, the hotkeys are the only part that's actually useful.)
 
+## Check environment
+
+`check_env.bat` verifies that Python is on PATH and that `mido` is installed:
+
+```bat
+check_env.bat           :: interactive, offers to install mido if missing
+check_env.bat /fix      :: install mido automatically
+check_env.bat /nopause  :: exit without waiting for a key
+```
+
+Exit code `0` = ready, `1` = something is missing. `check_env.bat` and `check_env.ps1` must stay in the same folder.
+
 ## Run
 
 Double-click `start.bat`, or run this in Python:
